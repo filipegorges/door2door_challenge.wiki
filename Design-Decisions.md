@@ -31,6 +31,8 @@
 
 - In order to validate whether the vehicles' location were within the assumed city boundaries range (3.5km), I've used the following [resource](https://www.movable-type.co.uk/scripts/latlong.html), and I've measured that range should be roughly within latitude 52.535N and longitude 13.453W: according to this resource, this should be within 3.427km of the office, which I've considered to be enough.
 
+- I've added a script on the simulator project folder to have it wait for the API server to be up, since the data is sent in sequence and it loads much faster than the application itself.
+
 ## Extras
 
 - If I had more time, I would have liked to customize the maps default markers to a different icon, and have them hold the timestamp of when that location was transmitted.
